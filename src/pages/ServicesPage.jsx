@@ -250,4 +250,21 @@ export default function ServicesPage() {
                           whileHover={{ y: -5, scale: 1.02 }}
                           className="card-hover bg-white p-6 rounded-xl border border-gray-100"
                         >
-                          <div className={`w-12 h-12 bg-gradient-to-br ${service.gradient} text
+                          <div className={`w-12 h-12 bg-gradient-to-br ${service.gradient} text-white rounded-xl flex items-center justify-center`}>
+                            <SubIconComponent className="w-6 h-6" />
+                          </div>
+                          <h4 className="font-semibold text-black mt-4 mb-2">{subService.name}</h4>
+                          <p className="text-sm text-gray-600">{subService.description}</p>
+                        </motion.div>
+                      )
+                    })}
+                  </div>
+                </motion.div>
+              </motion.div>
+            </div>
+          </section>
+        )
+      })}
+    </div>
+  )
+}
